@@ -1,6 +1,5 @@
-##  Hey! Nice to see you.👋
+##  Hey, Welcome to my page!👋
 
-Welcome to my page!
 I'm Sofi, Data Analyst from Indonesia. <br/>
 🔍 I'd like to do project that has relation to data. <br/>
 🌱 I’m currently learning everything 🤣 <br/>
